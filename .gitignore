@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local credentials / config files (NEVER commit bot tokens)
+*_config.json
+render_notifier_config.json
+
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend@
+
+# Packaging & build outputs
+*.zip
+dist/
+build/
+*.egg-info/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "render_notifier"
+version = "1.0.0"
+name = "Render Notifier (Telegram + Sound)"
+tagline = "Send Telegram notifications and audio alerts when Blender renders finish or cancel"
+maintainer = "Pablo Tamariz"
+type = "add-on"
+
+website = "https://github.com/PabloTamarizCajas/Blender_Render_Notifier"
+tags = ["Render", "System"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Send render completion notifications and detect Chat ID via the Telegram Bot API"
+files = "Optionally read/write local or shared JSON configuration for multi-machine sync"
